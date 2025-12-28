@@ -1,16 +1,67 @@
-# flutter_calculator
+# 🧮 Calculating with Style
 
-A new Flutter project.
+A sleek, compact, and modern calculator app built using **Flutter**.  
+Designed with a clean UI, intuitive layout, and smooth user interaction — inspired by real-world calculator devices.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- ➕➖✖️➗ Basic arithmetic operations
+- 🎯 Compact calculator frame (device-like feel)
+- 🌙 Modern dark UI
+- 🧼 Clean & minimal design
+- ⚠️ Error handling (division by zero)
+- 📱 Responsive and smooth performance
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🖼️ Preview
+---
+### Code Screenshot
+<img width="1919" height="1008" alt="Screenshot 2025-12-28 214831" src="https://github.com/user-attachments/assets/f071cc7c-16cc-4950-8659-e61bca0816a8" />
+
+---
+
+### Working Calculator Screenshot
+
+---
+
+<img width="1919" height="1031" alt="Screenshot 2025-12-28 214635" src="https://github.com/user-attachments/assets/9912d8b1-b41b-44f9-9a18-988e84e4fbd9" />
+
+---
+
+## 🛠️ Tech Stack
+
+- **Flutter**
+- **Dart**
+- Material UI Components
+
+---
+```text
+## 📂 Project Structure
+lib/
+└── main.dart
+```
+### samples, guidance on mobile development, and a full API reference.
+
+---
+
+# Simple and focused — all logic and UI in one file for clarity.
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Flutter SDK installed
+- Android Studio / VS Code
+- Emulator or physical device
+
+### Installation
+
+```bash
+git clone https://github.com/your-username/calculating-with-style.git
+cd calculating-with-style
+flutter pub get
+flutter run
